@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kartikmanchan21.twa",
+      "sha256_cert_fingerprints": [
+        "A5:C2:D3:1D:94:98:57:8C:EA:07:6A:DC:51:56:76:D1:05:5C:FD:42:77:A6:59:D4:1C:1C:67:A6:49:3E:5B:90"
+      ]
+    }
+  }
+]
